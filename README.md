@@ -17,3 +17,5 @@
 <img width="1726" height="899" alt="螢幕擷取畫面 2026-11-11 151537" src="https://github.com/user-attachments/assets/f68b14b3-0df8-4511-a14c-aeb64a02761f" />
 模組5作業截圖
 <img width="1544" height="913" alt="螢幕擷取畫面 2026-12-02 143701" src="https://github.com/user-attachments/assets/6ea1fb09-d131-41fa-ae7c-e58ba7ee1a5a" />
+模組6作業截圖
+https://tronclass.cjcu.edu.tw/api/uploads/4993563/blob?preview=true&refer_type=&refer_id=
